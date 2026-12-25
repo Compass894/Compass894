@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey, I'm Compass894 🛠️
 
-<!--
-**Compass894/Compass894** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer who is into birdwatching
 
-Here are some ideas to get you started:
+I'm a software engineer. Talk is cheap, show me the code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Fun fact
+
+- ⚡ I keep a notebook of error messages.
+
+## Off-screen
+
+- Enjoys fishing and plants
+- A firm believer in good documentation
+
+## Toolbox
+
+- C#
+- SQL
+- Elixir
+- Python & pandas
+- Scala
+- OCaml
+
+_Thanks for stopping by!_
